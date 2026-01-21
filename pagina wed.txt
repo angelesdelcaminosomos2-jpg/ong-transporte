@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ONG Transporte Solidario</title>
+</head>
+<body style="font-family: Arial; background-color:#f4f4f4; padding:20px;">
+
+    <h1 style="color:#0f766e;">ONG Transporte Solidario</h1>
+
+    <p>
+        Somos una organización sin ánimo de lucro dedicada al transporte social,
+        solidario y humanitario, cumpliendo con los estándares legales,
+        de seguridad vial y transparencia.
+    </p>
+
+    <h2>Servicios</h2>
+    <ul>
+        <li>Transporte social</li>
+        <li>Apoyo humanitario</li>
+        <li>Convenios institucionales</li>
+</ul>
+
+    <h2>Cumplimiento Legal</h2>
+    <ul>
+        <li>Personería jurídica</li>
+        <li>Normativa de transporte</li>
+        <li>Seguridad vial</li>
+        <li>Protección de datos</li>
+    </ul>
+
+    <h2>Contacto</h2>
+    <p>
+        Correo: contacto@ongtransportesolidario.org <br>
+        Teléfono: +57 000 000 0000
+    </p>
+
+    <hr>
+    <p style="font-size:12px;">
+        © 2026 ONG Transporte Solidario
+ </p>
+
+</body>
+</html>
